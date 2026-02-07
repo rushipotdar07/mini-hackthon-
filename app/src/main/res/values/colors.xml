@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#212121</color>
+    <color name="primary_color">#212121</color>
+    <color name="accent_color">#212121</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_200">#BB86FC</color>
+
+
+    <!-- Fitness Theme Colors -->
+    <color name="fitness_green">#4CAF50</color>
+    <color name="fitness_orange">#FF9800</color>
+    <color name="fitness_blue">#2196F3</color>
+    <color name="fitness_red">#F44336</color>
+    <color name="fitness_purple">#9C27B0</color>
+
+    <!-- Card Colors -->
+    <color name="card_steps">#E3F2FD</color>
+    <color name="card_calories">#FFF3E0</color>
+    <color name="card_distance">#F3E5F5</color>
+    <color name="card_heart">#FFEBEE</color>
+
+    <!-- Background -->
+    <color name="background_light">#F5F7FA</color>
+
+
+</resources>
